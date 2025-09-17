@@ -1,0 +1,22 @@
+.button {
+    background-color: rgb(38, 67, 227);
+    border-radius: 6px;
+    color: white;
+}
+
+.button :hover {
+    color: rgb(255, 255, 255);
+}
+
+.scrool{
+position: fixed;
+bottom: 10px;
+right: 20px;
+border: none;
+height: 30px;
+width: 30px;
+background-color: orange;
+display: none;
+border-radius: 20px;
+
+}
